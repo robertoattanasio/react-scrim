@@ -2,10 +2,14 @@
 
 Page transitions for React: a stack of curtains the consumer writes and animates, covered and uncovered from anywhere. Public package on npm.
 
+## Shared rules
+
+What every package shares is written once, in `node_modules/@robertoattanasio/tools/docs/`: [code.md](./node_modules/@robertoattanasio/tools/docs/code.md), [package.md](./node_modules/@robertoattanasio/tools/docs/package.md), [release.md](./node_modules/@robertoattanasio/tools/docs/release.md). Read them first. Below, only what is true in this package.
+
 ## Docs
 
 - [README.md](./README.md): install, links to the docs.
-- [docs/](./docs/): [create-scrim.md](./docs/create-scrim.md), [curtain.md](./docs/curtain.md), [cover-uncover.md](./docs/cover-uncover.md), [status.md](./docs/status.md), [stack.md](./docs/stack.md), [migration.md](./docs/migration.md), plus [scripts.md](./docs/scripts.md) and [release.md](./docs/release.md).
+- [docs/](./docs/): [create-scrim.md](./docs/create-scrim.md), [curtain.md](./docs/curtain.md), [cover-uncover.md](./docs/cover-uncover.md), [status.md](./docs/status.md), [stack.md](./docs/stack.md), [migration.md](./docs/migration.md).
 
 Read the relevant doc before changing the package. When an option, a phase or a rule of the stack changes, update its doc in the same change.
 
@@ -47,6 +51,4 @@ What to cover, when, and how the page reacts belongs to the app.
 ## Conventions
 
 - `scrim-store.ts` has no React import. `scrim.tsx` connects it with `useSyncExternalStore`.
-- Relative imports end in `.js`, types are imported with `import type`.
 - React and React DOM are peer dependencies. No other dependencies.
-- No comments in the code unless asked.
