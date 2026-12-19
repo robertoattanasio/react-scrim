@@ -47,6 +47,10 @@ These guides explain how to create and control a scrim, and how to build the cur
 - [Stack](./docs/stack.md): what happens when curtains overlap
 - [Migrating from 1.x](./docs/migration.md)
 
+## Scripts
+
+For the available project scripts and what they do, see [docs/scripts.md](./docs/scripts.md).
+
 ## License
 
 [MIT](./LICENSE)

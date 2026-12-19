@@ -43,22 +43,20 @@
     }
   },
   "scripts": {
-    "build": "rm -rf dist && tsc",
-    "clean": "tools clean",
+    "ts:check": "tsc --noEmit",
     "dev": "tsc --watch --preserveWatchOutput",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
-    "prettier": "prettier --write .",
-    "prettier:check": "prettier --check .",
-    "ts:check": "tsc --noEmit"
+    "build": "rm -rf dist && tsc",
+    "changeset:add": "changeset",
+    "changeset:bump": "changeset version",
+    "build:release": "npm run ts:check && npm run build && npm pack && changeset publish && git push --follow-tags"
   },
-  "prettier": "@robertoattanasio/tools/prettier",
   "peerDependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@robertoattanasio/tools": "^0.4.0",
-    "@types/react": "^19.2.14"
+    "@changesets/cli": "^2.31.1",
+    "@types/react": "^19.2.14",
+    "typescript": "^6.0.3"
   }
 }
